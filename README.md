@@ -1,14 +1,14 @@
 # Image Classification using Convolutional Neural Networks (CNN)
 
-**Author:** Akshat Garg  
+**Author:** Dev Anurag Varshney
 
-**Registration Number:** 23BCE10641 
+**Registration Number:** 23BCE10880 
 
-**Application Number:** IN26011052
+**Application Number:** IN26011235
 
-**Batch Number:** 1A
+**Batch Number:** 2(B)
 
-**Email ID:** akshat.23bce10641@vitbhopal.ac.in
+**Email ID:** dev.23bce10880@vitbhopal.ac.in
 
 ## Objective
 The objective of this project is to develop a Convolutional Neural Network (CNN) using TensorFlow/Keras to classify pet images into Cats and Dogs to support automated animal identification[cite: 2].
